@@ -2,7 +2,7 @@
 
 AIを活用して制作した成果物をまとめた個人ポートフォリオサイトです。
 
-🔗 **公開URL**: https://abigail0404-yama.github.io/ai-portfolio/
+🔗 **公開URL**: https://abigail0404-yama.github.io/ai-portfolio-site/
 
 ## 掲載実績
 
